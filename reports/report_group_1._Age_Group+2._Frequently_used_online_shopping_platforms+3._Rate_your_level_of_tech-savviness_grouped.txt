@@ -1,0 +1,21 @@
+Title: 1. Age Group: / 2. Frequently used online shopping platforms: / 3. Rate your level of tech-savviness:
+Analysis type: Grouped
+
+Main statistics:
+ - 18-24: 29 (25.4%)
+ - Shopee/Lazada: 28 (24.6%)
+ - TikTok Shop: 21 (18.4%)
+ - 5: 12 (10.5%)
+ - 4: 12 (10.5%)
+ - 3: 6 (5.3%)
+ - Brand Websites: 3 (2.6%)
+ - Social Media: 2 (1.8%)
+ - 25-34: 1 (0.9%)
+
+Key observations:
+ - The most frequent response is '18-24' with 29 responses (25.4%).
+ - The second most common is 'Shopee/Lazada' with 28 responses.
+
+Short conclusion:
+ - The chart shows main distribution and highlights the largest categories. Interpret with caution for low-frequency categories and missing data.
+ - For further analysis, consider cross-tabulation with demographic variables to see behavior patterns.
